@@ -4,11 +4,11 @@ import './App.css';
 
 // ---------- EDIT YOUR DETAILS HERE ----------
 const me = {
-  name: 'Vinay',
+  name: 'Vinay Vishwakarma',
   location: 'Maharashtra, India',
-  studying: 'Computer Science / IT',   // change to your exact course
-  email: 'your-email@example.com',
-  github: 'https://github.com/your-username',
+  studying: 'MCA / IT',   // change to your exact course
+  email: 'vinaymusclebuilding@gmail.com',
+  github: 'https://github.com/VinayC0dEr',
 };
 
 const skills = [
